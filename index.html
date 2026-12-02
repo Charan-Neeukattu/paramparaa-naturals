@@ -55,15 +55,15 @@
         <div class="bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
           <div class="text-sm font-semibold text-gray-900">📝 Order Window</div>
           <div class="text-sm text-gray-700 mt-1">
-            29th November (Sunday) <b>11:00 AM</b> to<br>
-            30th November (Monday) <b>01:00 PM</b>
+            2nd December (Wednesday) <b>11:00 AM</b> to<br>
+            3rd December (Thursday) <b>01:00 PM</b>
           </div>
         </div>
 
         <div class="bg-green-50 border border-green-200 rounded-2xl p-4">
           <div class="text-sm font-semibold text-gray-900">🚚 Delivery Schedule</div>
           <div class="text-sm text-gray-700 mt-1">
-            2nd December (Wednesday), <b>07:00 AM – 02:00 PM</b>
+            5th December (Saturday), <b>07:00 AM – 02:00 PM</b>
           </div>
         </div>
       </div>
@@ -363,7 +363,7 @@
           </div>
         </div>
 
-        <!-- Cart modal (mobile/tablet) -->
+        <!-- Cart modal (mobilefalselet) -->
         <div id="cartModal" class="fixed inset-0 z-50 hidden lg:hidden">
           <div class="absolute inset-0 bg-black/50" id="cartBackdrop"></div>
           <div class="absolute inset-x-0 bottom-0 p-0">
@@ -544,15 +544,15 @@
           const productList = [
             { category: 'Veggies', item: 'Green Chillies', price: 35, unit: '250gms', outOfStock: false },
             { category: 'Veggies', item: 'Dark Green Chillies', price: 35, unit: '250gms', outOfStock: false },
-            { category: 'Veggies', item: 'Chilli Baji (Bengaluru)', price: 120, unit: 'kg', outOfStock: true },
+            { category: 'Veggies', item: 'Chilli Baji (Bengaluru)', price: 120, unit: 'kg', outOfStock: false },
             { category: 'Veggies', item: 'Tomato', price: 65, unit: 'kg', outOfStock: false },
-            { category: 'Veggies', item: 'Tomato Raw', price: 70, unit: 'kg', outOfStock: true },
+            { category: 'Veggies', item: 'Tomato Raw', price: 70, unit: 'kg', outOfStock: false },
             { category: 'Veggies', item: 'Kashi Tomato', price: "Out of Stock", unit: '500gms', outOfStock: true },
             { category: 'Veggies', item: 'Brinjal Green Round', price: 100, unit: 'kg', outOfStock: false },
-            { category: 'Veggies', item: 'Brinjal Green Long', price: 90, unit: 'kg', outOfStock: true },
+            { category: 'Veggies', item: 'Brinjal Green Long', price: 90, unit: 'kg', outOfStock: false },
             { category: 'Veggies', item: 'Brinjal Black Round', price: 90, unit: 'kg', outOfStock: false },
             { category: 'Veggies', item: 'Brinjal Purple Long', price: 100, unit: 'kg', outOfStock: false },
-            { category: 'Veggies', item: 'Brinjal Bottle Purple', price: 110, unit: 'kg', outOfStock: true },
+            { category: 'Veggies', item: 'Brinjal Bottle Purple', price: 110, unit: 'kg', outOfStock: false },
             { category: 'Veggies', item: 'Brinjal Purple Round', price: 90, unit: 'kg', outOfStock: false },
             { category: 'Veggies', item: 'Ladies Finger (Okra)', price: 120, unit: 'kg', outOfStock: false },
             { category: 'Veggies', item: 'Cluster Beans', price: 120, unit: 'kg', outOfStock: false },
@@ -605,12 +605,12 @@
             { category: 'Roots & Tubers', item: 'Ginger', price: 300, unit: 'kg', outOfStock: false },
             { category: 'Roots & Tubers', item: 'Garlic', price: 350, unit: 'kg', outOfStock: false },
             { category: 'Roots & Tubers', item: 'Tapioca', price: "Out of Stock", unit: 'kg', outOfStock: false },
-            { category: 'Roots & Tubers', item: 'Elephant Foot Yam', price: 90, unit: 'kg', outOfStock: true },
+            { category: 'Roots & Tubers', item: 'Elephant Foot Yam', price: 90, unit: 'kg', outOfStock: false },
 
-            { category: 'Salad Veggies', item: 'Carrot Ooty', price: 180, unit: 'kg', outOfStock: true },
+            { category: 'Salad Veggies', item: 'Carrot Ooty', price: 180, unit: 'kg', outOfStock: false },
             { category: 'Salad Veggies', item: 'Carrot', price: 130, unit: 'kg', outOfStock: false },
             { category: 'Salad Veggies', item: 'Beetroot', price: 100, unit: 'kg', outOfStock: false },
-            { category: 'Salad Veggies', item: 'Beetroot Ooty', price: 160, unit: 'kg', outOfStock: true },
+            { category: 'Salad Veggies', item: 'Beetroot Ooty', price: 160, unit: 'kg', outOfStock: false },
             { category: 'Salad Veggies', item: 'Keera Dosa (Salad Cucumber)', price: 100, unit: 'kg', outOfStock: false },
             { category: 'Salad Veggies', item: 'Delhi Carrot (Gajjar)', price: "Out of Stock", unit: 'kg', outOfStock: true },
             { category: 'Salad Veggies', item: 'English Cucumber', price: 120, unit: 'kg', outOfStock: false },
@@ -659,23 +659,23 @@
             { category: 'Leafy Vegetables', item: 'Chinta Chigguru Akku', price: "Out of Stock", unit: 'Bunch (250gms)', outOfStock: true },
             { category: 'Leafy Vegetables', item: 'Chama Akku', price: "Out of Stock", unit: 'Bunch (250gms)', outOfStock: true },
 
-            { category: 'Exotics', item: 'Celery', price: 50, unit: 'Bunch', outOfStock: true },
-            { category: 'Exotics', item: 'Parsley', price: 50, unit: 'Bunch', outOfStock: true },
-            { category: 'Exotics', item: 'Spine Gourd', price: 320, unit: 'kg', outOfStock: true },
-            { category: 'Exotics', item: 'Zucchini yellow', price: 160, unit: 'kg', outOfStock: true },
-            { category: 'Exotics', item: 'Zucchini green', price: 160, unit: 'kg', outOfStock: true },
-            { category: 'Exotics', item: 'Lettuce Red', price: 65, unit: 'Bunch', outOfStock: true },
-            { category: 'Exotics', item: 'Lettuce Green', price: 55, unit: 'Bunch', outOfStock: true },
-            { category: 'Exotics', item: 'Ice Berg Lettuce', price: 70, unit: 'pc', outOfStock: true },
+            { category: 'Exotics', item: 'Celery', price: 50, unit: 'Bunch', outOfStock: false },
+            { category: 'Exotics', item: 'Parsley', price: 50, unit: 'Bunch', outOfStock: false },
+            { category: 'Exotics', item: 'Spine Gourd', price: 320, unit: 'kg', outOfStock: false },
+            { category: 'Exotics', item: 'Zucchini yellow', price: 160, unit: 'kg', outOfStock: false },
+            { category: 'Exotics', item: 'Zucchini green', price: 160, unit: 'kg', outOfStock: false },
+            { category: 'Exotics', item: 'Lettuce Red', price: 65, unit: 'Bunch', outOfStock: false },
+            { category: 'Exotics', item: 'Lettuce Green', price: 55, unit: 'Bunch', outOfStock: false },
+            { category: 'Exotics', item: 'Ice Berg Lettuce', price: 70, unit: 'pc', outOfStock: false },
             { category: 'Exotics', item: 'Oyster Mushrooms', price: "Out of Stock", unit: '200g', outOfStock: true },
-            { category: 'Exotics', item: 'Broccoli', price: 190, unit: 'kg', outOfStock: true },
+            { category: 'Exotics', item: 'Broccoli', price: 190, unit: 'kg', outOfStock: false },
             { category: 'Exotics', item: 'Cherry Tomato', price: 90, unit: '500gms', outOfStock: true },
-            { category: 'Exotics', item: 'Chow Chow', price: 130, unit: 'kg', outOfStock: true },
-            { category: 'Exotics', item: 'Pokchai Vegetable', price: 55, unit: 'pc', outOfStock: true },
-            { category: 'Exotics', item: 'Knol Knol', price: 140, unit: 'kg', outOfStock: true },
-            { category: 'Exotics', item: 'Blue Pea Flower(శంకు పుష్పి)', price: 20, unit: '50gms', outOfStock: true },
-            { category: 'Exotics', item: 'Asparagus', price: 600, unit: 'kg', outOfStock: true },
-            { category: 'Exotics', item: 'Green Basil', price: 400, unit: 'kg', outOfStock: true },
+            { category: 'Exotics', item: 'Chow Chow', price: 130, unit: 'kg', outOfStock: false },
+            { category: 'Exotics', item: 'Pokchai Vegetable', price: 55, unit: 'pc', outOfStock: false },
+            { category: 'Exotics', item: 'Knol Knol', price: 140, unit: 'kg', outOfStock: false },
+            { category: 'Exotics', item: 'Blue Pea Flower(శంకు పుష్పి)', price: 20, unit: '50gms', outOfStock: false },
+            { category: 'Exotics', item: 'Asparagus', price: 600, unit: 'kg', outOfStock: false },
+            { category: 'Exotics', item: 'Green Basil', price: 400, unit: 'kg', outOfStock: false },
 
             { category: 'Herbals', item: 'Betel Leaf (తమల పాకులు)', price: 20, unit: '10pcs', outOfStock: false },
             { category: 'Herbals', item: 'Doddapatre soppu (Vamu Leaves)', price: 30, unit: 'Bunch', outOfStock: false },
@@ -712,7 +712,7 @@
             { category: 'Fruits', item: 'Banana (Nendran)', price: 140, unit: 'kg', outOfStock: false },
             { category: 'Fruits', item: 'Banana (Red)', price: "out of stock", unit: 'kg', outOfStock: false },
             { category: 'Fruits', item: 'Banana (Red) Chandru', price: 180, unit: 'kg', outOfStock: true },
-            { category: 'Fruits', item: 'Banana (Yelakki)', price: 180, unit: 'kg', outOfStock: true },
+            { category: 'Fruits', item: 'Banana (Yelakki)', price: 180, unit: 'kg', outOfStock: false },
             { category: 'Fruits', item: 'Desi Pink Guava', price: 120, unit: 'kg', outOfStock: true },
             { category: 'Fruits', item: 'Guava (White)', price: 140, unit: 'kg', outOfStock: false },
             { category: 'Fruits', item: 'Guava (thai)', price: 185, unit: 'kg', outOfStock: false },
@@ -733,7 +733,7 @@
             { category: 'Fruits', item: 'Fresh Anjeer/Figs', price: 120, unit: '300gms', outOfStock: true },
             { category: 'Fruits', item: 'Dragon Fruit (White)', price: "out of stock", unit: 'kg', outOfStock: true },
             { category: 'Fruits', item: 'Dragon Fruit (Pink)', price: 185, unit: 'kg', outOfStock: false },
-            { category: 'Fruits', item: 'Sapota (Cricket Ball)', price: 160, unit: 'kg', outOfStock: true },
+            { category: 'Fruits', item: 'Sapota (Cricket Ball)', price: 160, unit: 'kg', outOfStock: false },
             { category: 'Fruits', item: 'Sapota', price: 160, unit: 'kg', outOfStock: true },
             { category: 'Fruits', item: 'Pineapple', price: 120, unit: 'kg', outOfStock: false },
             { category: 'Fruits', item: 'Mulberries', price: 80, unit: '150g', outOfStock: true },
